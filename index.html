@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#05060a" />
+    <title>Blackhole</title>
+    <link
+      rel="icon"
+      href="https://imgs.search.brave.com/UxWu-I0C6xVBZcPPJTbwBa9HauFuMZm4JeuRhgOXKKw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/aWNvbnNjb3V0LmNv/bS9pY29uL3ByZW1p/dW0vcG5nLTI1Ni10/aHVtYi9ibGFja2hv/bGUtaWNvbi1zdmct/ZG93bmxvYWQtcG5n/LTExNjkxMi5wbmc_/Zj13ZWJwJnc9MTI4"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="hud">
+      <div class="title">Blackhole</div>
+      <div class="hint">
+        Move mouse to aim • Click to reposition • Press <b>R</b> to reset
+      </div>
+    </div>
+
+    <canvas id="c"></canvas>
+
+    <div class="controls">
+      <label>
+        Gravity
+        <input
+          id="gravity"
+          type="range"
+          min="0.3"
+          max="4"
+          step="0.1"
+          value="1.5"
+        />
+      </label>
+      <label>
+        Speed
+        <input
+          id="speed"
+          type="range"
+          min="0.2"
+          max="3"
+          step="0.1"
+          value="1.0"
+        />
+      </label>
+      <label>
+        Particles
+        <input
+          id="count"
+          type="range"
+          min="300"
+          max="2500"
+          step="50"
+          value="900"
+        />
+      </label>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
